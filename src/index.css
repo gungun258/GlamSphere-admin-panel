@@ -1,0 +1,325 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playwrite+HU:wght@100..400&display=swap');
+
+html, body {
+  overflow-x: hidden !important;
+  width: 100%;
+}
+body { overflow-x: hidden; }
+*{font-family: "Nunito Sans", sans-serif !important;}
+h1,h2,h3,h4,h5,h6,.display-1,.display-2,.display-3,.display-4,.display-5,.display-6,.nav-link{font-family: "Lato", sans-serif !important;}
+.tag{ font-family: "Playwrite HU", cursive !important;}
+
+.border-theme{
+border: thin solid ;
+border-color: #CCBCAE !important;
+}
+
+
+.bg-theme{background-color:#53483F  !important; color:white !important;}
+.bg-light{background-color:#EFDBC4  !important; }
+.text-theme{color:#53483F  !important; }
+
+/* Override browser autofill yellow/blue background */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0px 1000px #EFDBC4 inset !important;
+  box-shadow: 0 0 0px 1000px #EFDBC4 inset !important;
+  -webkit-text-fill-color: #333 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+.text-light{color:#CCBCAE  !important; }
+ul{
+list-style: none;
+padding: 0px;
+margin: 0px;
+}
+.text-justify{
+text-align: justify;
+}
+
+.b1 {
+  background: url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80'); 
+  background-repeat: no-repeat; 
+  background-size: cover;
+  background-position: center;
+  min-height: 48vh; 
+  padding: 50px 0px;
+  border-radius: 8px;
+}
+.b2 {
+  background: url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80'); 
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  min-height: 48vh; 
+  background-position: center; 
+  padding: 50px 0px; 
+  margin-top: 30px; 
+  border-radius: 8px;
+}
+
+.banner {
+  background: linear-gradient(135deg, #53483F 0%, #352c25 100%) !important;
+  border-bottom: 2px solid #CCBCAE;
+  color: #FAF6F1 !important;
+  padding: 3rem 1.5rem !important;
+  position: relative;
+}
+.banner h3 {
+  color: #FAF6F1 !important;
+  font-weight: 700 !important;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+.banner p, .banner a {
+  color: #EFDBC4 !important;
+  font-weight: 500;
+}
+.banner a:hover {
+  color: #FAF6F1 !important;
+}
+.banner i {
+  color: #CCBCAE !important;
+}
+
+/* ── Responsive Tables: allow horizontal scroll on small screens ── */
+.table-responsive-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── Admin content: prevent width overflow when sidebar is open ── */
+#content {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* ════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+════════════════════════════════════ */
+
+/* Tablet (≤768px) */
+@media (max-width: 768px) {
+
+  /* Header top bar — stack vertically */
+  header .row { text-align: center; }
+  header .col-md-4 { text-align: center !important; }
+
+  /* Navbar brand / logo — smaller size */
+  header h1 { font-size: 1.5rem; }
+
+  /* Category circles — 3 per row on tablet */
+  .category-col { flex: 0 0 33.33%; max-width: 33.33%; }
+
+  /* Gender images — full width stack */
+  .gender-poster-wrap { height: 420px; }
+  .gender-overlay { height: 110px; padding-bottom: 16px; }
+  .gender-badge { font-size: 0.95rem; padding: 0.4rem 1.4rem; }
+
+  /* Product cards — 2 per row */
+  .product-col { flex: 0 0 50%; max-width: 50%; }
+
+  /* Type images — fixed height reduced */
+  .type-img { height: 160px !important; }
+
+  /* Admin tables: horizontal scroll */
+  main .table { min-width: 600px; }
+  main .col-md-10, main .col-md-11 { overflow-x: auto; }
+
+  /* Footer: stack all columns */
+  footer .col-md-4, footer .col-md-2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Mobile (≤480px) */
+@media (max-width: 480px) {
+
+  /* Logo / heading size */
+  .display-4 { font-size: 1.6rem !important; }
+  .display-6 { font-size: 1.2rem !important; }
+
+  /* Category circles — 2 per row on mobile */
+  .category-col { flex: 0 0 50%; max-width: 50%; }
+
+  /* Product cards — 1 per row on small mobile */
+  .product-col { flex: 0 0 100%; max-width: 100%; }
+
+  /* Type images */
+  .type-img { height: 120px !important; }
+
+  /* Banner title size */
+  .banner h2 { font-size: 1.4rem; }
+
+  /* Cart summary stacks nicely */
+  .cart-summary-col { flex: 0 0 100%; max-width: 100%; }
+
+  /* Checkout address form full width */
+  .checkout-col { flex: 0 0 100%; max-width: 100%; }
+
+  /* Buttons full-width on mobile */
+  .btn-mobile-full { width: 100%; }
+}
+
+/* ════════════════════════════════════
+   HOMEPAGE ENHANCEMENT SECTIONS
+════════════════════════════════════ */
+
+/* ── Why Choose GlamSphere ── */
+.feature-card {
+  border: 1px solid #CCBCAE;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  background: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.feature-card:hover,
+.feature-card:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(83, 72, 63, 0.13);
+}
+.feature-card:focus-visible {
+  outline: 2px solid #53483F;
+  outline-offset: 3px;
+}
+.feature-card .feature-icon {
+  font-size: 2.8rem;
+  color: #53483F;
+  margin-bottom: 1rem;
+  display: block;
+}
+.feature-card h5 {
+  font-weight: 700;
+  color: #53483F;
+  margin-bottom: 0.5rem;
+}
+.feature-card p {
+  color: #7a6a5a;
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+/* ── Featured Collections ── */
+.collection-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.10);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  background: #fff;
+}
+.collection-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 48px rgba(83, 72, 63, 0.18);
+}
+.collection-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.collection-card:hover img {
+  transform: scale(1.04);
+}
+.collection-card-body {
+  padding: 1.4rem 1.6rem 1.6rem;
+}
+.collection-card-body h3,
+.collection-card-body h4 {
+  color: #53483F;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+.collection-card-body p {
+  color: #7a6a5a;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+.btn-explore {
+  background-color: #53483F;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 1.2rem;
+  font-size: 0.88rem;
+  letter-spacing: 0.03em;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-explore:hover,
+.btn-explore:focus-visible {
+  background-color: #3a3028;
+  color: #EFDBC4;
+  transform: translateX(2px);
+}
+.btn-explore:focus-visible {
+  outline: 2px solid #53483F;
+  outline-offset: 3px;
+}
+
+/* ── Testimonials ── */
+.testimonial-card {
+  border: 1px solid #CCBCAE;
+  border-radius: 14px;
+  padding: 2rem;
+  background: #fff;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.testimonial-card:hover,
+.testimonial-card:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 36px rgba(83, 72, 63, 0.11);
+}
+.testimonial-card:focus-visible {
+  outline: 2px solid #53483F;
+  outline-offset: 3px;
+}
+.testimonial-card cite {
+  font-style: normal;
+}
+.testimonial-card .quote-icon {
+  font-size: 2rem;
+  color: #CCBCAE;
+  line-height: 1;
+  margin-bottom: 0.8rem;
+  display: block;
+}
+.testimonial-card .review-text {
+  font-style: italic;
+  color: #5a4a3a;
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.7;
+}
+.testimonial-card .stars {
+  color: #D4AF37;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 0.6rem;
+}
+.testimonial-card .customer-name {
+  font-weight: 700;
+  color: #53483F;
+  font-size: 0.95rem;
+}
+.testimonial-card .customer-label {
+  font-size: 0.8rem;
+  color: #9a8a7a;
+}
+
+/* Section divider line */
+.section-divider {
+  width: 60px;
+  height: 3px;
+  background: #53483F;
+  border-radius: 2px;
+  margin: 0.8rem auto 0;
+}
